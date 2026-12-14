@@ -3,22 +3,22 @@ import { Array as Arr, Option, Schema, pipe } from "effect";
 import { HEARD, registerMix } from "#/live/index.ts";
 import type { Mixer, MixPlayer, PlayerSetup } from "#/live/index.ts";
 
-/** @hime5 daw-view.fixture-worklet.test.support.stopped */
+/** @hime5 daw-view.fixture-worklet.test.worklet.stopped */
 const STOPPED = -1;
 
-/** @hime5 daw-view.fixture-worklet.test.support.first */
+/** @hime5 daw-view.fixture-worklet.test.worklet.first */
 const FIRST = 0;
 
-/** @hime5 daw-view.fixture-worklet.test.support.step */
+/** @hime5 daw-view.fixture-worklet.test.worklet.step */
 const STEP = 1;
 
-/** @hime5 daw-view.fixture-worklet.test.support.silent */
+/** @hime5 daw-view.fixture-worklet.test.worklet.silent */
 const SILENT = 0;
 
-/** @hime5 daw-view.fixture-worklet.test.support.decibels-per-bel */
+/** @hime5 daw-view.fixture-worklet.test.worklet.decibels-per-bel */
 const DECIBELS_PER_BEL = 20;
 
-/** @hime5 daw-view.fixture-worklet.test.support.ten */
+/** @hime5 daw-view.fixture-worklet.test.worklet.ten */
 const TEN = 10;
 
 /** @hime5 daw-view.fixture-worklet.init-schema */
