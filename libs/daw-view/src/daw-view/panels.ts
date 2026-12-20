@@ -20,7 +20,7 @@ import {
   dom,
   place,
   pressToggle,
-} from "@masseater.dev/plover/ui";
+} from "@r_masseater/plover/ui";
 import { Array as Arr, String as Str, pipe } from "effect";
 
 import { RULER_HEIGHT } from "#/song/index.ts";

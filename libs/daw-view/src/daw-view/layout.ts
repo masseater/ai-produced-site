@@ -1,4 +1,4 @@
-import { place } from "@masseater.dev/plover/ui";
+import { place } from "@r_masseater/plover/ui";
 import { Array as Arr, Option } from "effect";
 
 import type { Shell } from "#/daw-view/shell.ts";

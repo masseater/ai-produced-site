@@ -1,5 +1,5 @@
 import { describe, expect, it } from "@effect/vitest";
-import { defaultTheme, themeVariables } from "@masseater.dev/plover/theme";
+import { defaultTheme, themeVariables } from "@r_masseater/plover/theme";
 import { Effect, pipe, Array as Arr, Record as Rec, Option } from "effect";
 import type { Scope } from "effect";
 import { page } from "vite-plus/test/browser";
@@ -16,7 +16,7 @@ import type {
 } from "./index.ts";
 import { mountSong } from "./index.ts";
 
-import kit from "@masseater.dev/plover/kit.css?inline";
+import kit from "@r_masseater/plover/kit.css?inline";
 
 /** @hime5 daw-view.mount.test.timing */
 const TIMING = { tempo: 120, swing: 0.5, bars: 8, tail: 0.5 } as const;

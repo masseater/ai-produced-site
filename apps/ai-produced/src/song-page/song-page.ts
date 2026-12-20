@@ -1,4 +1,4 @@
-import { MainRegion } from "@masseater.dev/plover/ui";
+import { MainRegion } from "@r_masseater/plover/ui";
 import { Option, Schema } from "effect";
 import { Html } from "effect/ui/html";
 

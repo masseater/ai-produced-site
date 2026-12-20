@@ -1,4 +1,4 @@
-import { pressToggle } from "@masseater.dev/plover/ui";
+import { pressToggle } from "@r_masseater/plover/ui";
 import { clock } from "@r_masseater/quinvaro";
 import { Array as Arr, Option, pipe } from "effect";
 

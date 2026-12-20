@@ -1,6 +1,6 @@
-import { pathSitePages, pathSiteTheme } from "@masseater.dev/cloudflare-account/path-site-pages";
-import { page, pages, verbatim } from "@masseater.dev/plover";
-import type { PageHead } from "@masseater.dev/plover";
+import { pathSitePages, pathSiteTheme } from "@r_masseater/cloudflare-site/path-site-pages";
+import { page, pages, verbatim } from "@r_masseater/plover";
+import type { PageHead } from "@r_masseater/plover";
 import { Array as Arr, Option, pipe } from "effect";
 
 import { BASE_PATH, site } from "#/config/index.ts";

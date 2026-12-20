@@ -10,7 +10,7 @@ import {
   Text,
   dom,
   place,
-} from "@masseater.dev/plover/ui";
+} from "@r_masseater/plover/ui";
 import { Array as Arr, pipe } from "effect";
 import type { Option } from "effect";
 import { Pause, Play } from "lucide";

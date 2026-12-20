@@ -11,7 +11,7 @@ import {
   paintSeries,
   place,
   pressToggle,
-} from "@masseater.dev/plover/ui";
+} from "@r_masseater/plover/ui";
 import { Array as Arr, Option, pipe } from "effect";
 
 import { changeOf, namesOf, pressedIn } from "#/daw-view/mixing.ts";

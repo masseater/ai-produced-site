@@ -1,5 +1,5 @@
 import type { Credit } from "@masseater.dev/daw-view";
-import type { LocalizedText } from "@masseater.dev/plover";
+import type { LocalizedText } from "@r_masseater/plover";
 
 import { messages } from "#/messages.ts";
 

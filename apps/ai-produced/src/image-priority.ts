@@ -1,4 +1,4 @@
-import type { ImagePriority } from "@masseater.dev/plover/ui";
+import type { ImagePriority } from "@r_masseater/plover/ui";
 
 /** @hime5 ai-produced.image-priority.lead-index */
 const LEAD_INDEX = 0;

@@ -1,6 +1,6 @@
-import { verbatim } from "@masseater.dev/plover";
-import { Heading, Image, Link, Stack, Text } from "@masseater.dev/plover/ui";
-import type { HtmlElement, ImagePriority } from "@masseater.dev/plover/ui";
+import { verbatim } from "@r_masseater/plover";
+import { Heading, Image, Link, Stack, Text } from "@r_masseater/plover/ui";
+import type { HtmlElement, ImagePriority } from "@r_masseater/plover/ui";
 import type { Html } from "effect/ui/html";
 
 import { BASE_PATH } from "#/config/index.ts";

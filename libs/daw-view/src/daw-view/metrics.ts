@@ -1,4 +1,4 @@
-import { place } from "@masseater.dev/plover/ui";
+import { place } from "@r_masseater/plover/ui";
 import { Array as Arr, Option, pipe } from "effect";
 
 import { clamp } from "#/math.ts";

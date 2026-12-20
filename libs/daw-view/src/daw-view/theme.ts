@@ -1,5 +1,5 @@
-import type { Mode } from "@masseater.dev/plover/theme";
-import { themeColors } from "@masseater.dev/plover/ui";
+import type { Mode } from "@r_masseater/plover/theme";
+import { themeColors } from "@r_masseater/plover/ui";
 
 import type { Tint } from "#/song/index.ts";
 

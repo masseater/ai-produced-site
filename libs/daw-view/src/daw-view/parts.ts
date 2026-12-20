@@ -1,4 +1,4 @@
-import { Stack, dom } from "@masseater.dev/plover/ui";
+import { Stack, dom } from "@r_masseater/plover/ui";
 import { Option } from "effect";
 
 import { deckOf, headerOf } from "./page.ts";

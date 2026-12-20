@@ -1,4 +1,4 @@
-import { SeriesText, Text, dom, paintSeries } from "@masseater.dev/plover/ui";
+import { SeriesText, Text, dom, paintSeries } from "@r_masseater/plover/ui";
 import { Array as Arr, Option, pipe } from "effect";
 
 import { glideAt, glides } from "#/daw-view/roll-layout.ts";

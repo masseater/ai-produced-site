@@ -12,16 +12,19 @@
     "./worklet": "./src/worklet.ts"
   },
   "dependencies": {
-    "@masseater.dev/plover": "workspace:*",
+    "@r_masseater/plover": "catalog:",
     "@r_masseater/quinvaro": "catalog:",
     "effect": "catalog:stack",
     "lucide": "catalog:"
   },
   "devDependencies": {
+    "@alchemy.run/cloudflare": "catalog:stack",
+    "@alchemy.run/cloudflare-runtime": "catalog:stack",
+    "@distilled.cloud/cloudflare": "catalog:stack",
     "@effect/vitest": "catalog:",
     "@r_masseater/react-ui": "catalog:",
-    "@r_masseater/workers-otel": "catalog:",
     "@vitest/browser-playwright": "catalog:",
+    "alchemy": "catalog:stack",
     "dejavu-fonts-ttf": "catalog:",
     "typescript": "catalog:stack",
     "vite": "catalog:",
