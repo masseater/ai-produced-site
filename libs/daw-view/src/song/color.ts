@@ -1,3 +1,4 @@
+import type { OklchColor } from "@r_masseater/plover/theme";
 import { Option, String as Str, pipe, Number as Num } from "effect";
 
 import type { Tone } from "./song.ts";
@@ -76,13 +77,6 @@ const CHANNELS = {
   blue: { long: -0.0041960863, medium: -0.7034186147, short: 1.707614701 },
 } as const;
 
-/** @hime5 daw-view.song.color.oklch */
-interface Oklch {
-  readonly lightness: number;
-  readonly chroma: number;
-  readonly hue: number;
-}
-
 /** @hime5 daw-view.song.color.tint */
 export interface Tint {
   readonly lightness: number;
@@ -118,12 +112,12 @@ const cone = (lab: Lab, weights: Readonly<{ green: number; blue: number }>): num
 const channel = (cones: Cones, weights: Cones): number =>
   encoded(weights.long * cones.long + weights.medium * cones.medium + weights.short * cones.short);
 
-const labOf = ({ lightness, chroma, hue }: Oklch): Lab => {
+const labOf = ({ lightness, chroma, hue }: OklchColor): Lab => {
   const angle = (hue * Math.PI) / HALF_TURN;
   return { lightness, green: chroma * Math.cos(angle), blue: chroma * Math.sin(angle) };
 };
 
-const oklch = (color: Oklch): string => {
+const oklch = (color: OklchColor): string => {
   const lab = labOf(color);
   const cones = {
     long: cone(lab, CONES.long),

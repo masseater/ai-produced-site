@@ -1,4 +1,4 @@
-import { pathSiteConfig } from "@r_masseater/cloudflare-site/run-tasks";
+import { pathSiteConfig } from "@r_masseater/cloudflare-site/path-site-config";
 import { fumx } from "@r_masseater/fumx/vite";
 import { defineConfig, mergeConfig } from "vite-plus";
 
@@ -22,6 +22,10 @@ export default mergeConfig(
   }),
   defineConfig({
     msch: {
+      devDependencies: {
+        "plover reads the OpenTelemetry packages as optional peers": { use: ["instrumentation"] },
+        "plover renders the pages at build time in Miniflare": { dependencies: ["miniflare"] },
+      },
       fallow: {
         ignoreExports: [
           { file: "src/song/catalog/*/work.ts", exports: ["work"] },
